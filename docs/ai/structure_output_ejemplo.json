@@ -1,0 +1,31 @@
+{
+  "supplier": {
+    "name": "string|null", "booth_code": "string|null", "wechat": "string|null",
+    "phone": "string|null", "email": "string|null", "website": "string|null",
+    "evidence": [{"field": "booth_code", "media_id": "uuid", "quote": "11.2 C23"}]
+  },
+  "summary": "1-2 líneas en español",
+  "products": [
+    {
+      "name": "string",
+      "category_path": "string|null",
+      "brand_target": "novafit|novashop|klynea|otro",
+      "description": "string|null",
+      "price": "number|null", "currency": "USD|CNY|null",
+      "price_tiers": [{"min_qty": 3000, "price": 1.60}],
+      "moq": "int|null", "lead_time_days": "int|null",
+      "accepts_logo": "bool|null", "sample_terms": "string|null",
+      "materials": "string|null",
+      "starred": "bool",
+      "photo_ids": ["uuid"], "cover_photo_id": "uuid|null",
+      "evidence": [
+        {"field": "price", "source": "audio", "media_id": "uuid",
+         "start_ms": 102000, "end_ms": 106500, "quote": "uno ochenta y cinco"}
+      ],
+      "missing": ["lead_time_days", "sample_terms"],
+      "confidence": 0.0, "notes": "string|null"
+    }
+  ],
+  "unassigned_photo_ids": ["uuid"],
+  "stand_missing": ["card", "sign"]
+}
